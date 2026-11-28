@@ -4,7 +4,7 @@ This dashboard is generated automatically.
 
 **Tracker:** [4evrbugs](https://4evrbugs.com/)  
 **Issue details:** [ClassicWoWCommunity/forever-bugs](https://github.com/ClassicWoWCommunity/forever-bugs/issues)  
-**Last sync:** 2026-11-28T13:03:53.797Z
+**Last sync:** 2026-11-28T20:57:20.602Z
 
 **Tracked Hunter issues:** 33
 
@@ -22,7 +22,7 @@ This dashboard is generated automatically.
 
 | Issue | Category | Title | Updated |
 | --- | --- | --- | --- |
-| [#652](https://github.com/ClassicWoWCommunity/forever-bugs/issues/652) | Traps | Explosive trap initial damage missing sometimes | 2026-11-27 |
+| [#652](https://github.com/ClassicWoWCommunity/forever-bugs/issues/652) | Traps | Explosive trap initial damage missing sometimes | 2026-11-28 |
 | [#647](https://github.com/ClassicWoWCommunity/forever-bugs/issues/647) | Ranged | [Hunter] Auto-Shot can not be cancelled. | 2026-11-26 |
 | [#616](https://github.com/ClassicWoWCommunity/forever-bugs/issues/616) | Traps | Explosive Trap can only have one instance of the dot effect up at a time | 2026-11-23 |
 | [#588](https://github.com/ClassicWoWCommunity/forever-bugs/issues/588) | Talents | Permanence [legacy talent] has no effect on Trueshot Aura | 2026-11-21 |
