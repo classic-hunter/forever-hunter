@@ -1,79 +1,77 @@
 {
-  "generatedAt": "2026-11-29T10:28:55.720Z",
+  "generatedAt": "2026-11-29T19:18:12.043Z",
   "trackerUrl": "https://4evrbugs.com/",
   "upstreamRepo": "ClassicWoWCommunity/forever-bugs",
-  "count": 33,
+  "count": 31,
   "bugs": [
     {
       "number": 652,
       "title": "Explosive trap initial damage missing sometimes",
-      "status": "Awaiting review",
+      "status": "Open",
       "category": "Traps",
       "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/652",
       "trackerUrl": "https://4evrbugs.com/bug/652",
       "labels": [
-        "Spells and Talents",
-        "Pending Approval"
+        "Spells and Talents"
       ],
       "createdAt": "2026-11-27T21:04:47Z",
-      "updatedAt": "2026-11-28T18:34:01Z",
+      "updatedAt": "2026-11-29T17:09:38Z",
       "author": "Truehearth"
     },
     {
       "number": 647,
       "title": "[Hunter] Auto-Shot can not be cancelled.",
-      "status": "Awaiting review",
+      "status": "Open",
       "category": "Ranged",
       "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/647",
       "trackerUrl": "https://4evrbugs.com/bug/647",
       "labels": [
-        "Spells and Talents",
-        "Pending Approval"
+        "Spells and Talents"
       ],
       "createdAt": "2026-11-26T20:36:59Z",
-      "updatedAt": "2026-11-26T20:37:12Z",
+      "updatedAt": "2026-11-29T17:12:00Z",
       "author": "ryantheleach"
     },
     {
       "number": 619,
       "title": "Summon Hawk causes the whole nearby pack to aggro when used on a single mob - abnormal threat",
-      "status": "Open",
+      "status": "Needs info",
       "category": "Other",
       "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/619",
       "trackerUrl": "https://4evrbugs.com/bug/619",
-      "labels": [],
+      "labels": [
+        "Needs More Info"
+      ],
       "createdAt": "2026-11-24T03:11:20Z",
-      "updatedAt": "2026-11-26T16:35:16Z",
+      "updatedAt": "2026-11-29T17:20:11Z",
       "author": "yatelixinuo"
     },
     {
       "number": 616,
       "title": "Explosive Trap can only have one instance of the dot effect up at a time",
-      "status": "Awaiting review",
+      "status": "Open",
       "category": "Traps",
       "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/616",
       "trackerUrl": "https://4evrbugs.com/bug/616",
       "labels": [
-        "Spells and Talents",
-        "Pending Approval"
+        "Spells and Talents"
       ],
       "createdAt": "2026-11-23T21:39:15Z",
-      "updatedAt": "2026-11-23T21:39:32Z",
+      "updatedAt": "2026-11-29T17:20:27Z",
       "author": "jcdanel"
     },
     {
       "number": 588,
       "title": "Permanence [legacy talent] has no effect on Trueshot Aura",
-      "status": "Awaiting review",
+      "status": "Open",
       "category": "Talents",
       "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/588",
       "trackerUrl": "https://4evrbugs.com/bug/588",
       "labels": [
-        "Spells and Talents",
-        "Pending Approval"
+        "Spells and Talents"
       ],
       "createdAt": "2026-11-21T10:05:00Z",
-      "updatedAt": "2026-11-21T10:05:09Z",
+      "updatedAt": "2026-11-29T17:27:12Z",
       "author": "nerotix"
     },
     {
@@ -120,21 +118,6 @@
       "createdAt": "2026-11-18T04:41:36Z",
       "updatedAt": "2026-11-18T13:36:37Z",
       "author": "KevanGerabagi"
-    },
-    {
-      "number": 496,
-      "title": "Hunter Auto Shot Windup Prevents Certain Abilities from Activating",
-      "status": "Awaiting review",
-      "category": "Ranged",
-      "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/496",
-      "trackerUrl": "https://4evrbugs.com/bug/496",
-      "labels": [
-        "Spells and Talents",
-        "Pending Approval"
-      ],
-      "createdAt": "2026-11-12T15:59:19Z",
-      "updatedAt": "2026-11-12T19:01:36Z",
-      "author": "PhosGames"
     },
     {
       "number": 489,
@@ -184,16 +167,15 @@
     {
       "number": 469,
       "title": "Casting non-ranged abilities while a Hunter's auto shot is casting prevents them from casting",
-      "status": "Awaiting review",
+      "status": "Open",
       "category": "Ranged",
       "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/469",
       "trackerUrl": "https://4evrbugs.com/bug/469",
       "labels": [
-        "Spells and Talents",
-        "Pending Approval"
+        "Spells and Talents"
       ],
       "createdAt": "2026-11-09T13:07:34Z",
-      "updatedAt": "2026-11-14T10:04:20Z",
+      "updatedAt": "2026-11-29T17:51:20Z",
       "author": "watchyoursixx"
     },
     {
@@ -215,16 +197,15 @@
     {
       "number": 443,
       "title": "[Hunter][Talent] Entrapment and Freezing Trap",
-      "status": "Awaiting review",
+      "status": "Open",
       "category": "Traps",
       "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/443",
       "trackerUrl": "https://4evrbugs.com/bug/443",
       "labels": [
-        "Spells and Talents",
-        "Pending Approval"
+        "Spells and Talents"
       ],
       "createdAt": "2026-10-28T10:37:09Z",
-      "updatedAt": "2026-10-28T10:50:01Z",
+      "updatedAt": "2026-11-29T17:48:11Z",
       "author": "yannickls"
     },
     {
@@ -259,46 +240,43 @@
     {
       "number": 402,
       "title": "[Hunter][Pets] Pet regeneration & trailing issues",
-      "status": "Awaiting review",
+      "status": "Open",
       "category": "Pets",
       "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/402",
       "trackerUrl": "https://4evrbugs.com/bug/402",
       "labels": [
-        "Pending Approval",
         "NPCs"
       ],
       "createdAt": "2026-10-19T16:02:43Z",
-      "updatedAt": "2026-11-12T04:06:12Z",
+      "updatedAt": "2026-11-29T17:45:09Z",
       "author": "Sammy-BM"
     },
     {
       "number": 386,
       "title": "Auto Shot gets cancelled when quickly switching targets",
-      "status": "Awaiting review",
+      "status": "Open",
       "category": "Ranged",
       "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/386",
       "trackerUrl": "https://4evrbugs.com/bug/386",
       "labels": [
-        "Spells and Talents",
-        "Pending Approval"
+        "Spells and Talents"
       ],
       "createdAt": "2026-10-17T16:41:24Z",
-      "updatedAt": "2026-11-26T20:34:36Z",
+      "updatedAt": "2026-11-29T17:46:00Z",
       "author": "Trovsk"
     },
     {
       "number": 378,
       "title": "Beast Lore does not provide full information",
-      "status": "Awaiting review",
+      "status": "Open",
       "category": "Pets",
       "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/378",
       "trackerUrl": "https://4evrbugs.com/bug/378",
       "labels": [
-        "Spells and Talents",
-        "Pending Approval"
+        "Spells and Talents"
       ],
       "createdAt": "2026-10-16T20:25:11Z",
-      "updatedAt": "2026-10-16T20:25:25Z",
+      "updatedAt": "2026-11-29T17:46:19Z",
       "author": "kwazar-wow"
     },
     {
@@ -317,21 +295,6 @@
       "author": "kwazar-wow"
     },
     {
-      "number": 361,
-      "title": "[Hunter] Auto shot cast time can be removed by spamming Auto Shot",
-      "status": "Awaiting review",
-      "category": "Ranged",
-      "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/361",
-      "trackerUrl": "https://4evrbugs.com/bug/361",
-      "labels": [
-        "Spells and Talents",
-        "Pending Approval"
-      ],
-      "createdAt": "2026-10-16T06:33:23Z",
-      "updatedAt": "2026-11-12T03:06:53Z",
-      "author": "adocoD"
-    },
-    {
       "number": 352,
       "title": "[Hunter] Active Hawk keeps casting with !Aspect; stance API reports 0",
       "status": "Open",
@@ -348,17 +311,16 @@
     {
       "number": 345,
       "title": "Hunter pet happiness resets to Unhappy on entering a battleground and stays Unhappy after leaving",
-      "status": "Awaiting review",
+      "status": "Open",
       "category": "Pets",
       "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/345",
       "trackerUrl": "https://4evrbugs.com/bug/345",
       "labels": [
         "Spells and Talents",
-        "Pending Approval",
         "PvP"
       ],
       "createdAt": "2026-10-14T21:37:59Z",
-      "updatedAt": "2026-10-14T21:38:12Z",
+      "updatedAt": "2026-11-29T17:42:59Z",
       "author": "ArcSim"
     },
     {
@@ -379,16 +341,15 @@
     {
       "number": 246,
       "title": "Hunter Lone Wolf Buff Visual Bug",
-      "status": "Awaiting review",
+      "status": "Open",
       "category": "Pets",
       "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/246",
       "trackerUrl": "https://4evrbugs.com/bug/246",
       "labels": [
-        "Spells and Talents",
-        "Pending Approval"
+        "Spells and Talents"
       ],
       "createdAt": "2026-10-06T00:58:23Z",
-      "updatedAt": "2026-10-06T00:58:38Z",
+      "updatedAt": "2026-11-29T17:41:10Z",
       "author": "VeramosWoW"
     },
     {
@@ -409,17 +370,16 @@
     {
       "number": 73,
       "title": "Hunter Pet - Unique pet abilities do not consistently auto-cast when toggled on",
-      "status": "Awaiting review",
+      "status": "Open",
       "category": "Pets",
       "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/73",
       "trackerUrl": "https://4evrbugs.com/bug/73",
       "labels": [
         "Spells and Talents",
-        "Pending Approval",
         "Other"
       ],
       "createdAt": "2026-09-22T12:32:34Z",
-      "updatedAt": "2026-11-18T13:47:19Z",
+      "updatedAt": "2026-11-29T17:32:33Z",
       "author": "SinChase"
     },
     {
@@ -457,32 +417,30 @@
     {
       "number": 43,
       "title": "Using any shot/sting ability or toggling on /startattack will trigger the retry timer (0.1-0.4 second delay on next auto shot)",
-      "status": "Awaiting review",
+      "status": "Open",
       "category": "Ranged",
       "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/43",
       "trackerUrl": "https://4evrbugs.com/bug/43",
       "labels": [
-        "Spells and Talents",
-        "Pending Approval"
+        "Spells and Talents"
       ],
       "createdAt": "2026-09-19T18:16:06Z",
-      "updatedAt": "2026-09-19T18:50:40Z",
+      "updatedAt": "2026-11-29T17:29:25Z",
       "author": "Callmetobo"
     },
     {
       "number": 31,
       "title": "Hunter pet issues with unique attack speeds and normalization",
-      "status": "Awaiting review",
+      "status": "Open",
       "category": "Pets",
       "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/31",
       "trackerUrl": "https://4evrbugs.com/bug/31",
       "labels": [
         "Spells and Talents",
-        "Pending Approval",
         "Other"
       ],
       "createdAt": "2026-09-18T17:46:00Z",
-      "updatedAt": "2026-10-25T18:22:37Z",
+      "updatedAt": "2026-11-29T17:30:31Z",
       "author": "watchyoursixx"
     },
     {
