@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-01T02:14:50.921Z",
+  "generatedAt": "2026-12-01T19:31:35.467Z",
   "trackerUrl": "https://4evrbugs.com/",
   "upstreamRepo": "ClassicWoWCommunity/forever-bugs",
-  "count": 30,
+  "count": 28,
   "bugs": [
     {
       "number": 652,
@@ -307,37 +307,6 @@
       "createdAt": "2026-10-15T21:53:15Z",
       "updatedAt": "2026-11-12T20:01:12Z",
       "author": "3axap4eHko"
-    },
-    {
-      "number": 345,
-      "title": "Hunter pet happiness resets to Unhappy on entering a battleground and stays Unhappy after leaving",
-      "status": "Open",
-      "category": "Pets",
-      "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/345",
-      "trackerUrl": "https://4evrbugs.com/bug/345",
-      "labels": [
-        "Spells and Talents",
-        "Fixed",
-        "PvP"
-      ],
-      "createdAt": "2026-10-14T21:37:59Z",
-      "updatedAt": "2026-11-30T23:50:09Z",
-      "author": "ArcSim"
-    },
-    {
-      "number": 272,
-      "title": "Hunters automatically acquire a new target if the current target dies in the middle of a cast.",
-      "status": "Awaiting review",
-      "category": "Ranged",
-      "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/272",
-      "trackerUrl": "https://4evrbugs.com/bug/272",
-      "labels": [
-        "Spells and Talents",
-        "Pending Approval"
-      ],
-      "createdAt": "2026-10-08T00:45:33Z",
-      "updatedAt": "2026-11-30T23:55:15Z",
-      "author": "josh2602"
     },
     {
       "number": 246,

@@ -4,11 +4,11 @@ This dashboard is generated automatically.
 
 **Tracker:** [4evrbugs](https://4evrbugs.com/)  
 **Issue details:** [ClassicWoWCommunity/forever-bugs](https://github.com/ClassicWoWCommunity/forever-bugs/issues)  
-**Last sync:** 2026-12-01T02:14:50.921Z
+**Last sync:** 2026-12-01T19:31:35.467Z
 
-**Tracked Hunter issues:** 30
+**Tracked Hunter issues:** 28
 
-## Open (17)
+## Open (16)
 
 | Issue | Category | Title | Updated |
 | --- | --- | --- | --- |
@@ -23,14 +23,13 @@ This dashboard is generated automatically.
 | [#386](https://github.com/ClassicWoWCommunity/forever-bugs/issues/386) | Ranged | Auto Shot gets cancelled when quickly switching targets | 2026-11-29 |
 | [#378](https://github.com/ClassicWoWCommunity/forever-bugs/issues/378) | Pets | Beast Lore does not provide full information | 2026-11-29 |
 | [#352](https://github.com/ClassicWoWCommunity/forever-bugs/issues/352) | Talents | [Hunter] Active Hawk keeps casting with !Aspect; stance API reports 0 | 2026-11-12 |
-| [#345](https://github.com/ClassicWoWCommunity/forever-bugs/issues/345) | Pets | Hunter pet happiness resets to Unhappy on entering a battleground and stays Unhappy after leaving | 2026-11-30 |
 | [#246](https://github.com/ClassicWoWCommunity/forever-bugs/issues/246) | Pets | Hunter Lone Wolf Buff Visual Bug | 2026-11-29 |
 | [#76](https://github.com/ClassicWoWCommunity/forever-bugs/issues/76) | Ranged | Hunter - Auto shot sound doesn't trigger  while channeling Aimed shot | 2026-10-21 |
 | [#73](https://github.com/ClassicWoWCommunity/forever-bugs/issues/73) | Pets | Hunter Pet - Unique pet abilities do not consistently auto-cast when toggled on | 2026-11-29 |
 | [#43](https://github.com/ClassicWoWCommunity/forever-bugs/issues/43) | Ranged | Using any shot/sting ability or toggling on /startattack will trigger the retry timer (0.1-0.4 second delay on next auto shot) | 2026-11-29 |
 | [#14](https://github.com/ClassicWoWCommunity/forever-bugs/issues/14) | Ranged | Ranged swing timer is reset by melee | 2026-10-16 |
 
-## Awaiting review (12)
+## Awaiting review (11)
 
 | Issue | Category | Title | Updated |
 | --- | --- | --- | --- |
@@ -43,7 +42,6 @@ This dashboard is generated automatically.
 | [#453](https://github.com/ClassicWoWCommunity/forever-bugs/issues/453) | Talents | After being Mind Controlled/Slept by Mutanus the Devourer, multi shot can target party members | 2026-11-06 |
 | [#425](https://github.com/ClassicWoWCommunity/forever-bugs/issues/425) | Traps | ALL shaman totems are eating hunter traps, not just grounding. | 2026-10-22 |
 | [#377](https://github.com/ClassicWoWCommunity/forever-bugs/issues/377) | Pets | Hunter Pet happiness randomly resets to its maximum value | 2026-11-13 |
-| [#272](https://github.com/ClassicWoWCommunity/forever-bugs/issues/272) | Ranged | Hunters automatically acquire a new target if the current target dies in the middle of a cast. | 2026-11-30 |
 | [#49](https://github.com/ClassicWoWCommunity/forever-bugs/issues/49) | Pets | Hunter pet following targets movement if set to passive | 2026-09-20 |
 | [#48](https://github.com/ClassicWoWCommunity/forever-bugs/issues/48) | Pets | Hunter pet stats are not updating dynamically with gear and/or buff stat changes | 2026-10-11 |
 
