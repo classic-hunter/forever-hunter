@@ -4,14 +4,15 @@ This dashboard is generated automatically.
 
 **Tracker:** [4evrbugs](https://4evrbugs.com/)  
 **Issue details:** [ClassicWoWCommunity/forever-bugs](https://github.com/ClassicWoWCommunity/forever-bugs/issues)  
-**Last sync:** 2026-12-05T01:51:14.436Z
+**Last sync:** 2026-12-05T10:47:07.762Z
 
-**Tracked Hunter issues:** 28
+**Tracked Hunter issues:** 29
 
-## Open (16)
+## Open (17)
 
 | Issue | Category | Title | Updated |
 | --- | --- | --- | --- |
+| [#685](https://github.com/ClassicWoWCommunity/forever-bugs/issues/685) | Pets | [Hunter] Lone Wolf + active pet reduces damage to 96% after the 15% hotfix | 2026-12-05 |
 | [#652](https://github.com/ClassicWoWCommunity/forever-bugs/issues/652) | Traps | Explosive trap initial damage missing sometimes | 2026-11-30 |
 | [#647](https://github.com/ClassicWoWCommunity/forever-bugs/issues/647) | Ranged | [Hunter] Auto-Shot can not be cancelled. | 2026-11-29 |
 | [#616](https://github.com/ClassicWoWCommunity/forever-bugs/issues/616) | Traps | Explosive Trap can only have one instance of the dot effect up at a time | 2026-11-29 |

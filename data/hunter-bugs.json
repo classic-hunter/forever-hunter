@@ -1,9 +1,21 @@
 {
-  "generatedAt": "2026-12-05T01:51:14.436Z",
+  "generatedAt": "2026-12-05T10:47:07.762Z",
   "trackerUrl": "https://4evrbugs.com/",
   "upstreamRepo": "ClassicWoWCommunity/forever-bugs",
-  "count": 28,
+  "count": 29,
   "bugs": [
+    {
+      "number": 685,
+      "title": "[Hunter] Lone Wolf + active pet reduces damage to 96% after the 15% hotfix",
+      "status": "Open",
+      "category": "Pets",
+      "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/685",
+      "trackerUrl": "https://4evrbugs.com/bug/685",
+      "labels": [],
+      "createdAt": "2026-12-05T02:01:58Z",
+      "updatedAt": "2026-12-05T02:02:08Z",
+      "author": "yatelixinuo"
+    },
     {
       "number": 652,
       "title": "Explosive trap initial damage missing sometimes",
