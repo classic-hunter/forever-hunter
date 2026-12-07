@@ -1,9 +1,24 @@
 {
-  "generatedAt": "2026-12-07T01:53:48.810Z",
+  "generatedAt": "2026-12-07T11:38:45.407Z",
   "trackerUrl": "https://4evrbugs.com/",
   "upstreamRepo": "ClassicWoWCommunity/forever-bugs",
-  "count": 29,
+  "count": 30,
   "bugs": [
+    {
+      "number": 693,
+      "title": "Hunter - Taking Focused Fire and Lone Wolf, damage is reduced by 2% instead of increased by 2% when pet is out.",
+      "status": "Awaiting review",
+      "category": "Pets",
+      "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/693",
+      "trackerUrl": "https://4evrbugs.com/bug/693",
+      "labels": [
+        "Spells and Talents",
+        "Pending Approval"
+      ],
+      "createdAt": "2026-12-06T20:30:33Z",
+      "updatedAt": "2026-12-06T22:28:46Z",
+      "author": "dlmservers"
+    },
     {
       "number": 685,
       "title": "[Hunter] Lone Wolf + active pet reduces damage to 96% after the 15% hotfix",
