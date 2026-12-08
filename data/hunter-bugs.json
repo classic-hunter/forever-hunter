@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T11:38:45.407Z",
+  "generatedAt": "2026-12-08T02:05:51.230Z",
   "trackerUrl": "https://4evrbugs.com/",
   "upstreamRepo": "ClassicWoWCommunity/forever-bugs",
   "count": 30,
@@ -7,16 +7,15 @@
     {
       "number": 693,
       "title": "Hunter - Taking Focused Fire and Lone Wolf, damage is reduced by 2% instead of increased by 2% when pet is out.",
-      "status": "Awaiting review",
+      "status": "Open",
       "category": "Pets",
       "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/693",
       "trackerUrl": "https://4evrbugs.com/bug/693",
       "labels": [
-        "Spells and Talents",
-        "Pending Approval"
+        "Spells and Talents"
       ],
       "createdAt": "2026-12-06T20:30:33Z",
-      "updatedAt": "2026-12-06T22:28:46Z",
+      "updatedAt": "2026-12-07T17:56:43Z",
       "author": "dlmservers"
     },
     {
@@ -26,9 +25,11 @@
       "category": "Pets",
       "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/685",
       "trackerUrl": "https://4evrbugs.com/bug/685",
-      "labels": [],
+      "labels": [
+        "Spells and Talents"
+      ],
       "createdAt": "2026-12-05T02:01:58Z",
-      "updatedAt": "2026-12-05T02:02:08Z",
+      "updatedAt": "2026-12-07T17:56:02Z",
       "author": "yatelixinuo"
     },
     {
@@ -98,7 +99,7 @@
         "Spells and Talents"
       ],
       "createdAt": "2026-11-21T10:05:00Z",
-      "updatedAt": "2026-11-29T17:27:12Z",
+      "updatedAt": "2026-12-07T20:48:51Z",
       "author": "nerotix"
     },
     {
