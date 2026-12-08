@@ -4,7 +4,7 @@ This dashboard is generated automatically.
 
 **Tracker:** [4evrbugs](https://4evrbugs.com/)  
 **Issue details:** [ClassicWoWCommunity/forever-bugs](https://github.com/ClassicWoWCommunity/forever-bugs/issues)  
-**Last sync:** 2026-12-08T02:05:51.230Z
+**Last sync:** 2026-12-08T13:17:34.559Z
 
 **Tracked Hunter issues:** 30
 
