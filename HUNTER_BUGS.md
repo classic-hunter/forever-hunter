@@ -4,16 +4,16 @@ This dashboard is generated automatically.
 
 **Tracker:** [4evrbugs](https://4evrbugs.com/)  
 **Issue details:** [ClassicWoWCommunity/forever-bugs](https://github.com/ClassicWoWCommunity/forever-bugs/issues)  
-**Last sync:** 2026-12-08T13:17:34.559Z
+**Last sync:** 2026-12-09T00:45:26.602Z
 
-**Tracked Hunter issues:** 30
+**Tracked Hunter issues:** 31
 
-## Open (18)
+## Open (19)
 
 | Issue | Category | Title | Updated |
 | --- | --- | --- | --- |
 | [#693](https://github.com/ClassicWoWCommunity/forever-bugs/issues/693) | Pets | Hunter - Taking Focused Fire and Lone Wolf, damage is reduced by 2% instead of increased by 2% when pet is out. | 2026-12-07 |
-| [#685](https://github.com/ClassicWoWCommunity/forever-bugs/issues/685) | Pets | [Hunter] Lone Wolf + active pet reduces damage to 96% after the 15% hotfix | 2026-12-07 |
+| [#685](https://github.com/ClassicWoWCommunity/forever-bugs/issues/685) | Pets | [Hunter] Lone Wolf + active pet reduces damage to 96% after the 15% hotfix | 2026-12-08 |
 | [#652](https://github.com/ClassicWoWCommunity/forever-bugs/issues/652) | Traps | Explosive trap initial damage missing sometimes | 2026-11-30 |
 | [#647](https://github.com/ClassicWoWCommunity/forever-bugs/issues/647) | Ranged | [Hunter] Auto-Shot can not be cancelled. | 2026-11-29 |
 | [#616](https://github.com/ClassicWoWCommunity/forever-bugs/issues/616) | Traps | Explosive Trap can only have one instance of the dot effect up at a time | 2026-11-29 |
@@ -22,6 +22,7 @@ This dashboard is generated automatically.
 | [#443](https://github.com/ClassicWoWCommunity/forever-bugs/issues/443) | Traps | [Hunter][Talent] Entrapment and Freezing Trap | 2026-11-29 |
 | [#433](https://github.com/ClassicWoWCommunity/forever-bugs/issues/433) | Pets | [Hunter] [Pets] Pet Defensive not working as intended | 2026-11-11 |
 | [#402](https://github.com/ClassicWoWCommunity/forever-bugs/issues/402) | Pets | [Hunter][Pets] Pet regeneration & trailing issues | 2026-11-29 |
+| [#394](https://github.com/ClassicWoWCommunity/forever-bugs/issues/394) | Pets | Hunter Pet's Hit Chance Not Applying to Lightning Breath | 2026-12-08 |
 | [#386](https://github.com/ClassicWoWCommunity/forever-bugs/issues/386) | Ranged | Auto Shot gets cancelled when quickly switching targets | 2026-11-29 |
 | [#378](https://github.com/ClassicWoWCommunity/forever-bugs/issues/378) | Pets | Beast Lore does not provide full information | 2026-11-29 |
 | [#352](https://github.com/ClassicWoWCommunity/forever-bugs/issues/352) | Talents | [Hunter] Active Hawk keeps casting with !Aspect; stance API reports 0 | 2026-11-12 |

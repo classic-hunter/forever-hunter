@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-08T13:17:34.559Z",
+  "generatedAt": "2026-12-09T00:45:26.602Z",
   "trackerUrl": "https://4evrbugs.com/",
   "upstreamRepo": "ClassicWoWCommunity/forever-bugs",
-  "count": 30,
+  "count": 31,
   "bugs": [
     {
       "number": 693,
@@ -29,7 +29,7 @@
         "Spells and Talents"
       ],
       "createdAt": "2026-12-05T02:01:58Z",
-      "updatedAt": "2026-12-07T17:56:02Z",
+      "updatedAt": "2026-12-08T15:26:56Z",
       "author": "yatelixinuo"
     },
     {
@@ -278,6 +278,20 @@
       "createdAt": "2026-10-19T16:02:43Z",
       "updatedAt": "2026-11-29T17:45:09Z",
       "author": "Sammy-BM"
+    },
+    {
+      "number": 394,
+      "title": "Hunter Pet's Hit Chance Not Applying to Lightning Breath",
+      "status": "Open",
+      "category": "Pets",
+      "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/394",
+      "trackerUrl": "https://4evrbugs.com/bug/394",
+      "labels": [
+        "Other"
+      ],
+      "createdAt": "2026-10-19T00:08:48Z",
+      "updatedAt": "2026-12-08T15:05:20Z",
+      "author": "tunagobr"
     },
     {
       "number": 386,
