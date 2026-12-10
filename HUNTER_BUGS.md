@@ -4,9 +4,9 @@ This dashboard is generated automatically.
 
 **Tracker:** [4evrbugs](https://4evrbugs.com/)  
 **Issue details:** [ClassicWoWCommunity/forever-bugs](https://github.com/ClassicWoWCommunity/forever-bugs/issues)  
-**Last sync:** 2026-12-10T04:12:04.134Z
+**Last sync:** 2026-12-10T19:44:55.016Z
 
-**Tracked Hunter issues:** 31
+**Tracked Hunter issues:** 32
 
 ## Open (19)
 
@@ -32,10 +32,11 @@ This dashboard is generated automatically.
 | [#43](https://github.com/ClassicWoWCommunity/forever-bugs/issues/43) | Ranged | Using any shot/sting ability or toggling on /startattack will trigger the retry timer (0.1-0.4 second delay on next auto shot) | 2026-11-29 |
 | [#14](https://github.com/ClassicWoWCommunity/forever-bugs/issues/14) | Ranged | Ranged swing timer is reset by melee | 2026-10-16 |
 
-## Awaiting review (11)
+## Awaiting review (12)
 
 | Issue | Category | Title | Updated |
 | --- | --- | --- | --- |
+| [#704](https://github.com/ClassicWoWCommunity/forever-bugs/issues/704) | Pets | Casting Hunter Pet ability Dive will also issue the pet attack command | 2026-12-09 |
 | [#571](https://github.com/ClassicWoWCommunity/forever-bugs/issues/571) | Pets | Legacy Talent - Quick and the Dead not applying to certain spells | 2026-11-19 |
 | [#557](https://github.com/ClassicWoWCommunity/forever-bugs/issues/557) | Pets | Experience gain buffs do not apply to hunter pet. | 2026-11-18 |
 | [#550](https://github.com/ClassicWoWCommunity/forever-bugs/issues/550) | Pets | Hunter Owl Pet ability Mine! should be off the GCD. | 2026-11-18 |

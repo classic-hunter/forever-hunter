@@ -1,9 +1,24 @@
 {
-  "generatedAt": "2026-12-10T04:12:04.134Z",
+  "generatedAt": "2026-12-10T19:44:55.016Z",
   "trackerUrl": "https://4evrbugs.com/",
   "upstreamRepo": "ClassicWoWCommunity/forever-bugs",
-  "count": 31,
+  "count": 32,
   "bugs": [
+    {
+      "number": 704,
+      "title": "Casting Hunter Pet ability Dive will also issue the pet attack command",
+      "status": "Awaiting review",
+      "category": "Pets",
+      "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/704",
+      "trackerUrl": "https://4evrbugs.com/bug/704",
+      "labels": [
+        "Spells and Talents",
+        "Pending Approval"
+      ],
+      "createdAt": "2026-12-09T20:18:03Z",
+      "updatedAt": "2026-12-09T20:18:24Z",
+      "author": "Prox-1988"
+    },
     {
       "number": 693,
       "title": "Hunter - Taking Focused Fire and Lone Wolf, damage is reduced by 2% instead of increased by 2% when pet is out.",
