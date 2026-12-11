@@ -4,26 +4,27 @@ This dashboard is generated automatically.
 
 **Tracker:** [4evrbugs](https://4evrbugs.com/)  
 **Issue details:** [ClassicWoWCommunity/forever-bugs](https://github.com/ClassicWoWCommunity/forever-bugs/issues)  
-**Last sync:** 2026-12-10T19:44:55.016Z
+**Last sync:** 2026-12-11T10:17:47.983Z
 
-**Tracked Hunter issues:** 32
+**Tracked Hunter issues:** 33
 
-## Open (19)
+## Open (20)
 
 | Issue | Category | Title | Updated |
 | --- | --- | --- | --- |
+| [#711](https://github.com/ClassicWoWCommunity/forever-bugs/issues/711) | Pets | Hyjal Summit: hunter pets die to unavoidable raid mechanics (Spore Explosion, Chaos Brand/Fel Fire, Boulder Toss) | 2026-12-11 |
 | [#693](https://github.com/ClassicWoWCommunity/forever-bugs/issues/693) | Pets | Hunter - Taking Focused Fire and Lone Wolf, damage is reduced by 2% instead of increased by 2% when pet is out. | 2026-12-07 |
 | [#685](https://github.com/ClassicWoWCommunity/forever-bugs/issues/685) | Pets | [Hunter] Lone Wolf + active pet reduces damage to 96% after the 15% hotfix | 2026-12-08 |
-| [#652](https://github.com/ClassicWoWCommunity/forever-bugs/issues/652) | Traps | Explosive trap initial damage missing sometimes | 2026-11-30 |
+| [#652](https://github.com/ClassicWoWCommunity/forever-bugs/issues/652) | Traps | Explosive trap initial damage missing sometimes | 2026-12-11 |
 | [#647](https://github.com/ClassicWoWCommunity/forever-bugs/issues/647) | Ranged | [Hunter] Auto-Shot can not be cancelled. | 2026-11-29 |
-| [#616](https://github.com/ClassicWoWCommunity/forever-bugs/issues/616) | Traps | Explosive Trap can only have one instance of the dot effect up at a time | 2026-11-29 |
+| [#616](https://github.com/ClassicWoWCommunity/forever-bugs/issues/616) | Traps | Explosive Trap can only have one instance of the dot effect up at a time | 2026-12-11 |
 | [#588](https://github.com/ClassicWoWCommunity/forever-bugs/issues/588) | Talents | Permanence [legacy talent] has no effect on Trueshot Aura | 2026-12-07 |
 | [#469](https://github.com/ClassicWoWCommunity/forever-bugs/issues/469) | Ranged | Casting non-ranged abilities while a Hunter's auto shot is casting prevents them from casting | 2026-11-29 |
 | [#443](https://github.com/ClassicWoWCommunity/forever-bugs/issues/443) | Traps | [Hunter][Talent] Entrapment and Freezing Trap | 2026-11-29 |
 | [#433](https://github.com/ClassicWoWCommunity/forever-bugs/issues/433) | Pets | [Hunter] [Pets] Pet Defensive not working as intended | 2026-11-11 |
 | [#402](https://github.com/ClassicWoWCommunity/forever-bugs/issues/402) | Pets | [Hunter][Pets] Pet regeneration & trailing issues | 2026-11-29 |
-| [#394](https://github.com/ClassicWoWCommunity/forever-bugs/issues/394) | Pets | Hunter Pet's Hit Chance Not Applying to Lightning Breath | 2026-12-08 |
-| [#386](https://github.com/ClassicWoWCommunity/forever-bugs/issues/386) | Ranged | Auto Shot gets cancelled when quickly switching targets | 2026-11-29 |
+| [#394](https://github.com/ClassicWoWCommunity/forever-bugs/issues/394) | Pets | Hunter Pet's Hit Chance Not Applying to Lightning Breath | 2026-12-11 |
+| [#386](https://github.com/ClassicWoWCommunity/forever-bugs/issues/386) | Ranged | Auto Shot gets cancelled when quickly switching targets | 2026-12-11 |
 | [#378](https://github.com/ClassicWoWCommunity/forever-bugs/issues/378) | Pets | Beast Lore does not provide full information | 2026-11-29 |
 | [#352](https://github.com/ClassicWoWCommunity/forever-bugs/issues/352) | Talents | [Hunter] Active Hawk keeps casting with !Aspect; stance API reports 0 | 2026-11-12 |
 | [#246](https://github.com/ClassicWoWCommunity/forever-bugs/issues/246) | Pets | Hunter Lone Wolf Buff Visual Bug | 2026-11-29 |
@@ -41,7 +42,7 @@ This dashboard is generated automatically.
 | [#557](https://github.com/ClassicWoWCommunity/forever-bugs/issues/557) | Pets | Experience gain buffs do not apply to hunter pet. | 2026-11-18 |
 | [#550](https://github.com/ClassicWoWCommunity/forever-bugs/issues/550) | Pets | Hunter Owl Pet ability Mine! should be off the GCD. | 2026-11-18 |
 | [#489](https://github.com/ClassicWoWCommunity/forever-bugs/issues/489) | Pets | Hunter Pet - Prowl ablility inconsistent | 2026-11-25 |
-| [#488](https://github.com/ClassicWoWCommunity/forever-bugs/issues/488) | Pets | Summon Hawk returns to Hunter instead of attacking when pets are on Passive | 2026-11-12 |
+| [#488](https://github.com/ClassicWoWCommunity/forever-bugs/issues/488) | Pets | Summon Hawk returns to Hunter instead of attacking when pets are on Passive | 2026-12-11 |
 | [#475](https://github.com/ClassicWoWCommunity/forever-bugs/issues/475) | Pets | Bite currently not focus dump (hunter pet), intentional? | 2026-11-10 |
 | [#453](https://github.com/ClassicWoWCommunity/forever-bugs/issues/453) | Talents | After being Mind Controlled/Slept by Mutanus the Devourer, multi shot can target party members | 2026-11-06 |
 | [#425](https://github.com/ClassicWoWCommunity/forever-bugs/issues/425) | Traps | ALL shaman totems are eating hunter traps, not just grounding. | 2026-10-22 |
