@@ -4,9 +4,9 @@ This dashboard is generated automatically.
 
 **Tracker:** [4evrbugs](https://4evrbugs.com/)  
 **Issue details:** [ClassicWoWCommunity/forever-bugs](https://github.com/ClassicWoWCommunity/forever-bugs/issues)  
-**Last sync:** 2026-12-12T19:47:50.187Z
+**Last sync:** 2026-12-13T08:37:39.739Z
 
-**Tracked Hunter issues:** 33
+**Tracked Hunter issues:** 34
 
 ## Open (20)
 
@@ -33,10 +33,11 @@ This dashboard is generated automatically.
 | [#43](https://github.com/ClassicWoWCommunity/forever-bugs/issues/43) | Ranged | Using any shot/sting ability or toggling on /startattack will trigger the retry timer (0.1-0.4 second delay on next auto shot) | 2026-11-29 |
 | [#14](https://github.com/ClassicWoWCommunity/forever-bugs/issues/14) | Ranged | Ranged swing timer is reset by melee | 2026-12-12 |
 
-## Awaiting review (12)
+## Awaiting review (13)
 
 | Issue | Category | Title | Updated |
 | --- | --- | --- | --- |
+| [#719](https://github.com/ClassicWoWCommunity/forever-bugs/issues/719) | Ranged | Feign Death - More Broken | 2026-12-13 |
 | [#704](https://github.com/ClassicWoWCommunity/forever-bugs/issues/704) | Pets | Casting Hunter Pet ability Dive will also issue the pet attack command | 2026-12-09 |
 | [#571](https://github.com/ClassicWoWCommunity/forever-bugs/issues/571) | Pets | Legacy Talent - Quick and the Dead not applying to certain spells | 2026-11-19 |
 | [#557](https://github.com/ClassicWoWCommunity/forever-bugs/issues/557) | Pets | Experience gain buffs do not apply to hunter pet. | 2026-11-18 |

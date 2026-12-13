@@ -1,9 +1,24 @@
 {
-  "generatedAt": "2026-12-12T19:47:50.187Z",
+  "generatedAt": "2026-12-13T08:37:39.739Z",
   "trackerUrl": "https://4evrbugs.com/",
   "upstreamRepo": "ClassicWoWCommunity/forever-bugs",
-  "count": 33,
+  "count": 34,
   "bugs": [
+    {
+      "number": 719,
+      "title": "Feign Death - More Broken",
+      "status": "Awaiting review",
+      "category": "Ranged",
+      "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/719",
+      "trackerUrl": "https://4evrbugs.com/bug/719",
+      "labels": [
+        "Spells and Talents",
+        "Pending Approval"
+      ],
+      "createdAt": "2026-12-13T02:17:39Z",
+      "updatedAt": "2026-12-13T02:17:50Z",
+      "author": "SinChase"
+    },
     {
       "number": 711,
       "title": "Hyjal Summit: hunter pets die to unavoidable raid mechanics (Spore Explosion, Chaos Brand/Fel Fire, Boulder Toss)",
