@@ -1,9 +1,24 @@
 {
-  "generatedAt": "2026-12-14T00:59:19.598Z",
+  "generatedAt": "2026-12-14T15:42:42.694Z",
   "trackerUrl": "https://4evrbugs.com/",
   "upstreamRepo": "ClassicWoWCommunity/forever-bugs",
-  "count": 34,
+  "count": 33,
   "bugs": [
+    {
+      "number": 720,
+      "title": "[Hunter][Hunter Pet][Marksmanship][Lone Wolf] Speccing 1/1 into Lone Wolf talent results in pet doing ~12% less damage when called",
+      "status": "Awaiting review",
+      "category": "Pets",
+      "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/720",
+      "trackerUrl": "https://4evrbugs.com/bug/720",
+      "labels": [
+        "Spells and Talents",
+        "Pending Approval"
+      ],
+      "createdAt": "2026-12-13T19:37:46Z",
+      "updatedAt": "2026-12-13T19:37:59Z",
+      "author": "mixies7"
+    },
     {
       "number": 719,
       "title": "Feign Death - More Broken",
@@ -16,7 +31,7 @@
         "Pending Approval"
       ],
       "createdAt": "2026-12-13T02:17:39Z",
-      "updatedAt": "2026-12-13T15:55:44Z",
+      "updatedAt": "2026-12-14T09:52:25Z",
       "author": "SinChase"
     },
     {
@@ -101,20 +116,6 @@
       "createdAt": "2026-11-26T20:36:59Z",
       "updatedAt": "2026-11-29T17:12:00Z",
       "author": "ryantheleach"
-    },
-    {
-      "number": 619,
-      "title": "Summon Hawk causes the whole nearby pack to aggro when used on a single mob - abnormal threat",
-      "status": "Needs info",
-      "category": "Other",
-      "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/619",
-      "trackerUrl": "https://4evrbugs.com/bug/619",
-      "labels": [
-        "Needs More Info"
-      ],
-      "createdAt": "2026-11-24T03:11:20Z",
-      "updatedAt": "2026-11-30T23:51:45Z",
-      "author": "yatelixinuo"
     },
     {
       "number": 616,
@@ -203,21 +204,6 @@
       "createdAt": "2026-11-12T04:20:40Z",
       "updatedAt": "2026-11-25T09:37:44Z",
       "author": "SinChase"
-    },
-    {
-      "number": 488,
-      "title": "Summon Hawk returns to Hunter instead of attacking when pets are on Passive",
-      "status": "Awaiting review",
-      "category": "Pets",
-      "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/488",
-      "trackerUrl": "https://4evrbugs.com/bug/488",
-      "labels": [
-        "Spells and Talents",
-        "Pending Approval"
-      ],
-      "createdAt": "2026-11-12T01:29:05Z",
-      "updatedAt": "2026-12-11T06:43:37Z",
-      "author": "PhosGames"
     },
     {
       "number": 475,
