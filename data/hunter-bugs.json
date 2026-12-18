@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-18T16:16:57.901Z",
+  "generatedAt": "2026-12-18T20:37:53.153Z",
   "trackerUrl": "https://4evrbugs.com/",
   "upstreamRepo": "ClassicWoWCommunity/forever-bugs",
-  "count": 33,
+  "count": 28,
   "bugs": [
     {
       "number": 720,
@@ -16,7 +16,7 @@
         "Pending Approval"
       ],
       "createdAt": "2026-12-13T19:37:46Z",
-      "updatedAt": "2026-12-13T19:37:59Z",
+      "updatedAt": "2026-12-18T18:36:41Z",
       "author": "mixies7"
     },
     {
@@ -62,20 +62,6 @@
       "author": "Prox-1988"
     },
     {
-      "number": 693,
-      "title": "Hunter - Taking Focused Fire and Lone Wolf, damage is reduced by 2% instead of increased by 2% when pet is out.",
-      "status": "Open",
-      "category": "Pets",
-      "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/693",
-      "trackerUrl": "https://4evrbugs.com/bug/693",
-      "labels": [
-        "Spells and Talents"
-      ],
-      "createdAt": "2026-12-06T20:30:33Z",
-      "updatedAt": "2026-12-07T17:56:43Z",
-      "author": "dlmservers"
-    },
-    {
       "number": 685,
       "title": "[Hunter] Lone Wolf + active pet reduces damage to 96% after the 15% hotfix",
       "status": "Open",
@@ -90,20 +76,6 @@
       "author": "yatelixinuo"
     },
     {
-      "number": 652,
-      "title": "Explosive trap initial damage missing sometimes",
-      "status": "Open",
-      "category": "Traps",
-      "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/652",
-      "trackerUrl": "https://4evrbugs.com/bug/652",
-      "labels": [
-        "Spells and Talents"
-      ],
-      "createdAt": "2026-11-27T21:04:47Z",
-      "updatedAt": "2026-12-11T02:43:51Z",
-      "author": "Truehearth"
-    },
-    {
       "number": 647,
       "title": "[Hunter] Auto-Shot can not be cancelled.",
       "status": "Open",
@@ -116,20 +88,6 @@
       "createdAt": "2026-11-26T20:36:59Z",
       "updatedAt": "2026-11-29T17:12:00Z",
       "author": "ryantheleach"
-    },
-    {
-      "number": 616,
-      "title": "Explosive Trap can only have one instance of the dot effect up at a time",
-      "status": "Open",
-      "category": "Traps",
-      "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/616",
-      "trackerUrl": "https://4evrbugs.com/bug/616",
-      "labels": [
-        "Spells and Talents"
-      ],
-      "createdAt": "2026-11-23T21:39:15Z",
-      "updatedAt": "2026-12-11T04:45:56Z",
-      "author": "jcdanel"
     },
     {
       "number": 588,
@@ -308,34 +266,6 @@
       "author": "Sammy-BM"
     },
     {
-      "number": 394,
-      "title": "Hunter Pet's Hit Chance Not Applying to Lightning Breath",
-      "status": "Open",
-      "category": "Pets",
-      "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/394",
-      "trackerUrl": "https://4evrbugs.com/bug/394",
-      "labels": [
-        "Other"
-      ],
-      "createdAt": "2026-10-19T00:08:48Z",
-      "updatedAt": "2026-12-11T05:04:04Z",
-      "author": "tunagobr"
-    },
-    {
-      "number": 386,
-      "title": "Auto Shot gets cancelled when quickly switching targets",
-      "status": "Open",
-      "category": "Ranged",
-      "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/386",
-      "trackerUrl": "https://4evrbugs.com/bug/386",
-      "labels": [
-        "Spells and Talents"
-      ],
-      "createdAt": "2026-10-17T16:41:24Z",
-      "updatedAt": "2026-12-11T06:42:09Z",
-      "author": "Trovsk"
-    },
-    {
       "number": 378,
       "title": "Beast Lore does not provide full information",
       "status": "Open",
@@ -361,7 +291,7 @@
         "Other"
       ],
       "createdAt": "2026-10-16T20:17:19Z",
-      "updatedAt": "2026-11-13T23:15:36Z",
+      "updatedAt": "2026-12-18T18:47:52Z",
       "author": "kwazar-wow"
     },
     {
@@ -451,7 +381,7 @@
         "Other"
       ],
       "createdAt": "2026-09-20T03:27:17Z",
-      "updatedAt": "2026-10-11T01:36:38Z",
+      "updatedAt": "2026-12-18T19:18:17Z",
       "author": "VeramosWoW"
     },
     {
