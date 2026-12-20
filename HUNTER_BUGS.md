@@ -4,9 +4,9 @@ This dashboard is generated automatically.
 
 **Tracker:** [4evrbugs](https://4evrbugs.com/)  
 **Issue details:** [ClassicWoWCommunity/forever-bugs](https://github.com/ClassicWoWCommunity/forever-bugs/issues)  
-**Last sync:** 2026-12-20T13:24:43.519Z
+**Last sync:** 2026-12-20T18:28:15.106Z
 
-**Tracked Hunter issues:** 28
+**Tracked Hunter issues:** 27
 
 ## Open (15)
 
@@ -28,14 +28,13 @@ This dashboard is generated automatically.
 | [#43](https://github.com/ClassicWoWCommunity/forever-bugs/issues/43) | Ranged | Using any shot/sting ability or toggling on /startattack will trigger the retry timer (0.1-0.4 second delay on next auto shot) | 2026-11-29 |
 | [#14](https://github.com/ClassicWoWCommunity/forever-bugs/issues/14) | Ranged | Ranged swing timer is reset by melee | 2026-12-12 |
 
-## Awaiting review (13)
+## Awaiting review (12)
 
 | Issue | Category | Title | Updated |
 | --- | --- | --- | --- |
 | [#720](https://github.com/ClassicWoWCommunity/forever-bugs/issues/720) | Pets | [Hunter][Hunter Pet][Marksmanship][Lone Wolf] Speccing 1/1 into Lone Wolf talent results in pet doing ~12% less damage when called | 2026-12-18 |
 | [#719](https://github.com/ClassicWoWCommunity/forever-bugs/issues/719) | Ranged | Feign Death - More Broken | 2026-12-14 |
 | [#704](https://github.com/ClassicWoWCommunity/forever-bugs/issues/704) | Pets | Casting Hunter Pet ability Dive will also issue the pet attack command | 2026-12-09 |
-| [#571](https://github.com/ClassicWoWCommunity/forever-bugs/issues/571) | Pets | Legacy Talent - Quick and the Dead not applying to certain spells | 2026-11-19 |
 | [#557](https://github.com/ClassicWoWCommunity/forever-bugs/issues/557) | Pets | Experience gain buffs do not apply to hunter pet. | 2026-11-18 |
 | [#550](https://github.com/ClassicWoWCommunity/forever-bugs/issues/550) | Pets | Hunter Owl Pet ability Mine! should be off the GCD. | 2026-11-18 |
 | [#489](https://github.com/ClassicWoWCommunity/forever-bugs/issues/489) | Pets | Hunter Pet - Prowl ablility inconsistent | 2026-11-25 |

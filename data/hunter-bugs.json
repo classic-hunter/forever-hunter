@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-20T13:24:43.519Z",
+  "generatedAt": "2026-12-20T18:28:15.106Z",
   "trackerUrl": "https://4evrbugs.com/",
   "upstreamRepo": "ClassicWoWCommunity/forever-bugs",
-  "count": 28,
+  "count": 27,
   "bugs": [
     {
       "number": 720,
@@ -102,21 +102,6 @@
       "createdAt": "2026-11-21T10:05:00Z",
       "updatedAt": "2026-12-07T20:48:51Z",
       "author": "nerotix"
-    },
-    {
-      "number": 571,
-      "title": "Legacy Talent - Quick and the Dead not applying to certain spells",
-      "status": "Awaiting review",
-      "category": "Pets",
-      "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/571",
-      "trackerUrl": "https://4evrbugs.com/bug/571",
-      "labels": [
-        "Spells and Talents",
-        "Pending Approval"
-      ],
-      "createdAt": "2026-11-19T15:08:30Z",
-      "updatedAt": "2026-11-19T15:14:29Z",
-      "author": "SinChase"
     },
     {
       "number": 557,
