@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T18:28:15.106Z",
+  "generatedAt": "2026-12-20T22:27:38.650Z",
   "trackerUrl": "https://4evrbugs.com/",
   "upstreamRepo": "ClassicWoWCommunity/forever-bugs",
   "count": 27,
@@ -12,11 +12,10 @@
       "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/720",
       "trackerUrl": "https://4evrbugs.com/bug/720",
       "labels": [
-        "Spells and Talents",
-        "Pending Approval"
+        "Spells and Talents"
       ],
       "createdAt": "2026-12-13T19:37:46Z",
-      "updatedAt": "2026-12-18T18:36:41Z",
+      "updatedAt": "2026-12-20T22:23:03Z",
       "author": "mixies7"
     },
     {

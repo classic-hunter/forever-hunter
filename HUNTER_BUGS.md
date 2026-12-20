@@ -4,7 +4,7 @@ This dashboard is generated automatically.
 
 **Tracker:** [4evrbugs](https://4evrbugs.com/)  
 **Issue details:** [ClassicWoWCommunity/forever-bugs](https://github.com/ClassicWoWCommunity/forever-bugs/issues)  
-**Last sync:** 2026-12-20T18:28:15.106Z
+**Last sync:** 2026-12-20T22:27:38.650Z
 
 **Tracked Hunter issues:** 27
 
@@ -32,7 +32,7 @@ This dashboard is generated automatically.
 
 | Issue | Category | Title | Updated |
 | --- | --- | --- | --- |
-| [#720](https://github.com/ClassicWoWCommunity/forever-bugs/issues/720) | Pets | [Hunter][Hunter Pet][Marksmanship][Lone Wolf] Speccing 1/1 into Lone Wolf talent results in pet doing ~12% less damage when called | 2026-12-18 |
+| [#720](https://github.com/ClassicWoWCommunity/forever-bugs/issues/720) | Pets | [Hunter][Hunter Pet][Marksmanship][Lone Wolf] Speccing 1/1 into Lone Wolf talent results in pet doing ~12% less damage when called | 2026-12-20 |
 | [#719](https://github.com/ClassicWoWCommunity/forever-bugs/issues/719) | Ranged | Feign Death - More Broken | 2026-12-14 |
 | [#704](https://github.com/ClassicWoWCommunity/forever-bugs/issues/704) | Pets | Casting Hunter Pet ability Dive will also issue the pet attack command | 2026-12-09 |
 | [#557](https://github.com/ClassicWoWCommunity/forever-bugs/issues/557) | Pets | Experience gain buffs do not apply to hunter pet. | 2026-11-18 |
