@@ -4,14 +4,15 @@ This dashboard is generated automatically.
 
 **Tracker:** [4evrbugs](https://4evrbugs.com/)  
 **Issue details:** [ClassicWoWCommunity/forever-bugs](https://github.com/ClassicWoWCommunity/forever-bugs/issues)  
-**Last sync:** 2026-12-21T02:11:04.154Z
+**Last sync:** 2026-12-21T08:59:12.193Z
 
 **Tracked Hunter issues:** 27
 
-## Open (15)
+## Open (16)
 
 | Issue | Category | Title | Updated |
 | --- | --- | --- | --- |
+| [#720](https://github.com/ClassicWoWCommunity/forever-bugs/issues/720) | Pets | [Hunter][Hunter Pet][Marksmanship][Lone Wolf] Speccing 1/1 into Lone Wolf talent results in pet doing ~12% less damage when called | 2026-12-20 |
 | [#711](https://github.com/ClassicWoWCommunity/forever-bugs/issues/711) | Pets | Hyjal Summit: hunter pets die to unavoidable raid mechanics (Spore Explosion, Chaos Brand/Fel Fire, Boulder Toss) | 2026-12-11 |
 | [#685](https://github.com/ClassicWoWCommunity/forever-bugs/issues/685) | Pets | [Hunter] Lone Wolf + active pet reduces damage to 96% after the 15% hotfix | 2026-12-08 |
 | [#647](https://github.com/ClassicWoWCommunity/forever-bugs/issues/647) | Ranged | [Hunter] Auto-Shot can not be cancelled. | 2026-11-29 |
@@ -28,11 +29,10 @@ This dashboard is generated automatically.
 | [#43](https://github.com/ClassicWoWCommunity/forever-bugs/issues/43) | Ranged | Using any shot/sting ability or toggling on /startattack will trigger the retry timer (0.1-0.4 second delay on next auto shot) | 2026-11-29 |
 | [#14](https://github.com/ClassicWoWCommunity/forever-bugs/issues/14) | Ranged | Ranged swing timer is reset by melee | 2026-12-12 |
 
-## Awaiting review (12)
+## Awaiting review (11)
 
 | Issue | Category | Title | Updated |
 | --- | --- | --- | --- |
-| [#720](https://github.com/ClassicWoWCommunity/forever-bugs/issues/720) | Pets | [Hunter][Hunter Pet][Marksmanship][Lone Wolf] Speccing 1/1 into Lone Wolf talent results in pet doing ~12% less damage when called | 2026-12-20 |
 | [#719](https://github.com/ClassicWoWCommunity/forever-bugs/issues/719) | Ranged | Feign Death - More Broken | 2026-12-14 |
 | [#704](https://github.com/ClassicWoWCommunity/forever-bugs/issues/704) | Pets | Casting Hunter Pet ability Dive will also issue the pet attack command | 2026-12-09 |
 | [#557](https://github.com/ClassicWoWCommunity/forever-bugs/issues/557) | Pets | Experience gain buffs do not apply to hunter pet. | 2026-11-18 |
