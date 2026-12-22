@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T16:50:57.814Z",
+  "generatedAt": "2026-12-22T22:01:25.430Z",
   "trackerUrl": "https://4evrbugs.com/",
   "upstreamRepo": "ClassicWoWCommunity/forever-bugs",
   "count": 26,
@@ -21,7 +21,7 @@
     {
       "number": 719,
       "title": "Feign Death - More Broken",
-      "status": "Awaiting review",
+      "status": "Open",
       "category": "Ranged",
       "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/719",
       "trackerUrl": "https://4evrbugs.com/bug/719",
@@ -338,7 +338,7 @@
     {
       "number": 48,
       "title": "Hunter pet stats are not updating dynamically with gear and/or buff stat changes",
-      "status": "Awaiting review",
+      "status": "Open",
       "category": "Pets",
       "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/48",
       "trackerUrl": "https://4evrbugs.com/bug/48",
@@ -376,7 +376,7 @@
         "Seen"
       ],
       "createdAt": "2026-09-18T00:55:21Z",
-      "updatedAt": "2026-12-22T15:50:12Z",
+      "updatedAt": "2026-12-22T18:40:28Z",
       "author": "watchyoursixx"
     }
   ]
