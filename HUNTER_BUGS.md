@@ -4,14 +4,15 @@ This dashboard is generated automatically.
 
 **Tracker:** [4evrbugs](https://4evrbugs.com/)  
 **Issue details:** [ClassicWoWCommunity/forever-bugs](https://github.com/ClassicWoWCommunity/forever-bugs/issues)  
-**Last sync:** 2026-12-26T00:04:11.667Z
+**Last sync:** 2026-12-26T05:58:24.708Z
 
-**Tracked Hunter issues:** 26
+**Tracked Hunter issues:** 27
 
-## Open (18)
+## Open (19)
 
 | Issue | Category | Title | Updated |
 | --- | --- | --- | --- |
+| [#748](https://github.com/ClassicWoWCommunity/forever-bugs/issues/748) | Pets | Hunter pets only pick up the hunter's attack speed every ~5.3 seconds, so Rapid Fire lasts 10.5 or 15.8 seconds on the pet | 2026-12-26 |
 | [#720](https://github.com/ClassicWoWCommunity/forever-bugs/issues/720) | Pets | [Hunter][Hunter Pet][Marksmanship][Lone Wolf] Speccing 1/1 into Lone Wolf talent results in pet doing ~12% less damage when called | 2026-12-20 |
 | [#719](https://github.com/ClassicWoWCommunity/forever-bugs/issues/719) | Ranged | Feign Death - More Broken | 2026-12-22 |
 | [#711](https://github.com/ClassicWoWCommunity/forever-bugs/issues/711) | Pets | Hyjal Summit: hunter pets die to unavoidable raid mechanics (Spore Explosion, Chaos Brand/Fel Fire, Boulder Toss) | 2026-12-11 |

@@ -1,9 +1,23 @@
 {
-  "generatedAt": "2026-12-26T00:04:11.667Z",
+  "generatedAt": "2026-12-26T05:58:24.708Z",
   "trackerUrl": "https://4evrbugs.com/",
   "upstreamRepo": "ClassicWoWCommunity/forever-bugs",
-  "count": 26,
+  "count": 27,
   "bugs": [
+    {
+      "number": 748,
+      "title": "Hunter pets only pick up the hunter's attack speed every ~5.3 seconds, so Rapid Fire lasts 10.5 or 15.8 seconds on the pet",
+      "status": "Open",
+      "category": "Pets",
+      "url": "https://github.com/ClassicWoWCommunity/forever-bugs/issues/748",
+      "trackerUrl": "https://4evrbugs.com/bug/748",
+      "labels": [
+        "Spells and Talents"
+      ],
+      "createdAt": "2026-12-26T00:17:38Z",
+      "updatedAt": "2026-12-26T00:21:07Z",
+      "author": "dodoels"
+    },
     {
       "number": 720,
       "title": "[Hunter][Hunter Pet][Marksmanship][Lone Wolf] Speccing 1/1 into Lone Wolf talent results in pet doing ~12% less damage when called",
